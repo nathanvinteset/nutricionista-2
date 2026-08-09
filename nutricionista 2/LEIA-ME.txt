@@ -1,0 +1,5 @@
+ESSENZA NUTRI — PACOTE CORRIGIDO
+
+1. O index.html desta versão possui CSS e imagens essenciais incorporados e pode ser aberto diretamente para prévia.
+2. Para publicar, envie TODO o conteúdo deste pacote para a hospedagem, mantendo as pastas css, js e images.
+3. Telefone, endereços, Instagram, e-mail e domínio usados nesta versão são fictícios/demonstrativos.
